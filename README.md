@@ -241,23 +241,5 @@ Update the input image path in `image_classifier.py` before running the script.
 
 ---
 
-## Future Improvements
 
-- Improve fretboard segmentation accuracy.
-- Improve robustness across different camera angles.
-- Expand the dataset to include additional guitar chords.
-- Account for varying skin tones, guitar colors, and lighting conditions.
-- Preserve additional information regarding individual finger placement.
-- Implement real-time guitar chord recognition using video input.
 
----
-
-## Acknowledgments
-
-This project was developed as part of ECEN 447: Digital Image Processing at Texas A&M University.
-
-Generative AI was utilized to assist with code debugging, machine learning implementation, and equation formatting. The primary focus of the project was the development and experimentation of digital image processing techniques.
-
----
-
-**Stay tuned for future updates!**
